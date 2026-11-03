@@ -100,6 +100,14 @@ ggplot(xtx, aes(genome_pos / 1e6, -log10(qval))) +
 
 ggsave(paste0(OUTDIR,"/baypass_xtx_scan.png"), width = 10, height = 5)
 
+xtx_outliers <- xtx %>%
+  filter(qval < threshold) %>%
+  arrange(desc(qval)) %>%
+  dplyr::select(MRK, CHROM, POS, M_XtX, XtXst, pval, qval)
+
+head(xtx_outliers, 10)
+write_tsv(xtx_outliers, "baypass/Lottia_bp_xtx_outliers.txt")
+
 ##Genotype–environment association
 
 covariates <- readLines("baypass/Lottia.baypass.covariates.txt")

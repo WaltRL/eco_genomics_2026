@@ -523,3 +523,64 @@ column -t fst/pairwise_fst_summary.txt
 **Next Steps:**
 
 -   Done with unit!
+
+------------------------------------------------------------------------
+
+## 11.3.2026 - Genes and Gene Ontology
+
+-   Identify Gene Ontology (GO) terms that are over-represented among genes containing outlier SNPs, using topGO
+
+-   Identify the genes near outlier SNPs, and the type of change each SNP makes (gene types), using SnpEff output
+
+-   Bring together our results so far to start building a story
+
+**Working Directory:**
+
+`/gpfs1/home/w/r/wreganlo/eco_genomics_2026/population_genetics`
+
+**Input Files:**
+
+`/Lottia_bp_xtx_outliers.txt`
+
+`/lottia_gene2GO.map`
+
+`/lottia_snp2gene_genic.tsv`
+
+**Output Files:**
+
+`/gpfs1/home/w/r/wreganlo/eco_genomics_2026/population_genetics/population_genomics_notebook.md`
+
+`/gpfs1/home/w/r/wreganlo/eco_genomics_2026/population_genetics/myscripts/11.03.2026_gene_ontology`
+
+**Programs and dependencies:**
+
+-   `R version 4.5.1`
+
+-   `R-Studio`
+
+-   `TopGo`
+
+-   `BiocManager 1.30.26`
+
+**Scripts:**
+
+`none`
+
+**Code:**
+
+``` r
+```
+
+**Image:**
+
+![](myresults/genes/annocount.png)
+
+![](myresults/genes/topGO_BP_.png)
+
+**Notes / Observations:**
+
+-   We spent the second half of class looking into each of the metrics we have looked at throughout this unit and the material we have gone through, take a look at the in class tutorial for the types of questions that each of these analyses can answer.
+
+**Next Steps:**
+
+-   I believe this unit is now over!
