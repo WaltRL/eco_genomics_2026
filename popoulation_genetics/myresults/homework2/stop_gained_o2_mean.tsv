@@ -1,0 +1,2 @@
+CHROM	POS	covariate	BF_dB	GeneID	Annotation	MRK	Beta_is	M_Pearson
+KB200814.1	125165	o2_mean	44.52583787	LOTGIDRAFT_238648	stop_gained	1459777	-0.0282118	-0.35309702

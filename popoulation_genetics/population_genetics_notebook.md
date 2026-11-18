@@ -8,7 +8,7 @@
 
 ## \*\* - Template
 
--   
+- 
 
 **Working Directory**
 
@@ -26,9 +26,9 @@
 
 **Programs and dependencies:**
 
--   `R version 4.5.1`
+- `R version 4.5.1`
 
--   `R-Studio`
+- `R-Studio`
 
 **Scripts:**
 
@@ -51,7 +51,7 @@
 
 **Notes / Observations:**
 
--   
+- 
 
 **Next Steps:**
 
@@ -59,9 +59,9 @@
 
 ## 10.20.2026 - VCF Messing Around
 
--   Setting up and copying files into my data
+- Setting up and copying files into my data
 
--   using plink to run analysis
+- using plink to run analysis
 
 **Working Directory**
 
@@ -83,11 +83,11 @@
 
 **Programs and dependencies:**
 
--   `R version 4.5.1`
+- `R version 4.5.1`
 
--   `R-Studio`
+- `R-Studio`
 
--   `PLINK v1.9.0-b.7.7 64-bit (22 Oct 2024)`
+- `PLINK v1.9.0-b.7.7 64-bit (22 Oct 2024)`
 
 **Scripts:**
 
@@ -210,19 +210,19 @@ done
 
 **Notes / Observations:**
 
--   
+- 
 
 **Next Steps:**
 
--   More in class learning
+- More in class learning
 
 ------------------------------------------------------------------------
 
 ## 10.22.2026 - Genetic Diversity
 
--   Working more with the data and finding genetic diversity metrics (nucleotide diversity (π), Tajima’s D and heterozygosity measure)
+- Working more with the data and finding genetic diversity metrics (nucleotide diversity (π), Tajima’s D and heterozygosity measure)
 
--   Made Pi folder in myresults
+- Made Pi folder in myresults
 
 **Working Directory**
 
@@ -240,11 +240,11 @@ done
 
 **Programs and dependencies:**
 
--   `R version 4.5.1`
+- `R version 4.5.1`
 
--   `R-Studio`
+- `R-Studio`
 
--   `VCF Tools 0.1.16`
+- `VCF Tools 0.1.16`
 
 **Scripts:**
 
@@ -307,7 +307,7 @@ wc -l pops/*.txt
 
 ## 10.27.2026 - Finishing Population Diversity and Starting Selective Sweeps
 
--   working with the same script as last time, just finishing it up
+- working with the same script as last time, just finishing it up
 
 **Working Directory**
 
@@ -333,13 +333,13 @@ wc -l pops/*.txt
 
 **Programs and dependencies:**
 
--   `R version 4.5.1`
+- `R version 4.5.1`
 
--   `R-Studio`
+- `R-Studio`
 
--   `VCF Tools 0.1.16`
+- `VCF Tools 0.1.16`
 
--   `GCC 13.3.0-xp3epyt`
+- `GCC 13.3.0-xp3epyt`
 
 **Scripts:**
 
@@ -472,9 +472,9 @@ column -t fst/pairwise_fst_summary.txt
 
 ## 10.29.2026 - BayPass
 
--   working with same data, not running any of the terminal scripts as it would take too long.
+- working with same data, not running any of the terminal scripts as it would take too long.
 
--   made a new script for it.
+- made a new script for it.
 
 **Working Directory**
 
@@ -492,9 +492,9 @@ column -t fst/pairwise_fst_summary.txt
 
 **Programs and dependencies:**
 
--   `R version 4.5.1 (with Tidyverse)`
+- `R version 4.5.1 (with Tidyverse)`
 
--   `R-Studio`
+- `R-Studio`
 
 **Scripts:**
 
@@ -518,21 +518,21 @@ column -t fst/pairwise_fst_summary.txt
 
 **Notes / Observations:**
 
--   See the tutorial for the BayPass input files!!
+- See the tutorial for the BayPass input files!!
 
 **Next Steps:**
 
--   Done with unit!
+- Done with unit!
 
 ------------------------------------------------------------------------
 
 ## 11.3.2026 - Genes and Gene Ontology
 
--   Identify Gene Ontology (GO) terms that are over-represented among genes containing outlier SNPs, using topGO
+- Identify Gene Ontology (GO) terms that are over-represented among genes containing outlier SNPs, using topGO
 
--   Identify the genes near outlier SNPs, and the type of change each SNP makes (gene types), using SnpEff output
+- Identify the genes near outlier SNPs, and the type of change each SNP makes (gene types), using SnpEff output
 
--   Bring together our results so far to start building a story
+- Bring together our results so far to start building a story
 
 **Working Directory:**
 
@@ -554,13 +554,13 @@ column -t fst/pairwise_fst_summary.txt
 
 **Programs and dependencies:**
 
--   `R version 4.5.1`
+- `R version 4.5.1`
 
--   `R-Studio`
+- `R-Studio`
 
--   `TopGo`
+- `TopGo`
 
--   `BiocManager 1.30.26`
+- `BiocManager 1.30.26`
 
 **Scripts:**
 
@@ -579,8 +579,8 @@ column -t fst/pairwise_fst_summary.txt
 
 **Notes / Observations:**
 
--   We spent the second half of class looking into each of the metrics we have looked at throughout this unit and the material we have gone through, take a look at the in class tutorial for the types of questions that each of these analyses can answer.
+- We spent the second half of class looking into each of the metrics we have looked at throughout this unit and the material we have gone through, take a look at the in class tutorial for the types of questions that each of these analyses can answer.
 
 **Next Steps:**
 
--   I believe this unit is now over!
+- I believe this unit is now over!
