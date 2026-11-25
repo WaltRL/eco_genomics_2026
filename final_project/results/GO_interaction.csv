@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0002009","morphogenesis of an epithelium",419,17,3.76,1,1.9e-07,6.1e-08,4.52127659574468
+"GO:0007043","cell-cell junction assembly",56,7,0.5,3,6.3e-07,2.4e-05,14
+"GO:0007398","ectoderm development",11,3,0.1,8,0.00011,0.00011,30
+"GO:0016339","calcium-dependent cell-cell adhesion via plasma membrane cell adhesion molecules",16,3,0.14,16,0.00036,0.00036,21.4285714285714
+"GO:0051014","actin filament severing",17,3,0.15,18,0.00044,0.00044,20
+"GO:0010466","negative regulation of peptidase activity",54,4,0.48,25,0.00138,0.00138,8.33333333333333
+"GO:0007283","spermatogenesis",81,6,0.73,6,8.6e-05,0.0014,8.21917808219178
+"GO:0044331","cell-cell adhesion mediated by cadherin",25,3,0.22,26,0.0014,0.0014,13.6363636363636
+"GO:0034332","adherens junction organization",26,3,0.23,27,0.00158,0.00158,13.0434782608696
+"GO:0070830","bicellular tight junction assembly",33,3,0.3,33,0.00316,0.00316,10
+"GO:0046209","nitric oxide metabolic process",10,2,0.09,36,0.00343,0.00343,22.2222222222222
+"GO:0071385","cellular response to glucocorticoid stimulus",10,2,0.09,37,0.00343,0.00343,22.2222222222222
+"GO:0007156","homophilic cell adhesion via plasma membrane adhesion molecules",73,4,0.66,42,0.00417,0.00417,6.06060606060606
+"GO:0060027","convergent extension involved in gastrulation",76,4,0.68,44,0.00482,0.00482,5.88235294117647
+"GO:0048251","elastic fiber assembly",12,2,0.11,45,0.00497,0.00497,18.1818181818182
+"GO:0050795","regulation of behavior",13,2,0.12,51,0.00584,0.00584,16.6666666666667
+"GO:0060541","respiratory system development",13,2,0.12,52,0.00584,0.00584,16.6666666666667
+"GO:0033993","response to lipid",125,6,1.12,23,0.00091,0.00645,5.35714285714286
+"GO:0045104","intermediate filament cytoskeleton organization",31,4,0.28,11,0.00016,0.00657,14.2857142857143
+"GO:0055113","epiboly involved in gastrulation with mouth forming second",43,3,0.39,56,0.0067,0.0067,7.69230769230769
+"GO:0007631","feeding behavior",14,2,0.13,58,0.00678,0.00678,15.3846153846154
+"GO:0042659","regulation of cell fate specification",14,2,0.13,59,0.00678,0.00678,15.3846153846154
+"GO:0009749","response to glucose",15,2,0.13,62,0.00777,0.00777,15.3846153846154
+"GO:0060795","cell fate commitment involved in formation of primary germ layer",16,2,0.14,67,0.00883,0.00883,14.2857142857143
+"GO:0045109","intermediate filament organization",17,2,0.15,71,0.00995,0.00995,13.3333333333333
+"GO:0045995","regulation of embryonic development",17,2,0.15,72,0.00995,0.00995,13.3333333333333
+"GO:0007018","microtubule-based movement",186,6,1.67,54,0.0066,0.01512,3.59281437125749
+"GO:0007229","integrin-mediated signaling pathway",59,3,0.53,81,0.01592,0.01592,5.66037735849057
+"GO:0030334","regulation of cell migration",217,5,1.95,122,0.04586,0.01617,2.56410256410256
+"GO:0035082","axoneme assembly",44,3,0.39,61,0.00715,0.01621,7.69230769230769

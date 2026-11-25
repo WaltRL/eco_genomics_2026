@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0045132","meiotic chromosome segregation",11,7,0.59,15,3.3e-07,3.3e-07,11.864406779661
+"GO:0006888","endoplasmic reticulum to Golgi vesicle-mediated transport",87,17,4.64,23,2.8e-06,4.8e-07,3.66379310344828
+"GO:0030968","endoplasmic reticulum unfolded protein response",39,11,2.08,28,3.9e-06,3.9e-06,5.28846153846154
+"GO:0006614","SRP-dependent cotranslational protein targeting to membrane",15,7,0.8,31,5.3e-06,5.3e-06,8.75
+"GO:0035082","axoneme assembly",38,13,2.03,9,3.9e-08,6.6e-06,6.40394088669951
+"GO:0036503","ERAD pathway",79,19,4.21,7,2.2e-08,1.2e-05,4.51306413301663
+"GO:0070192","chromosome organization involved in meiotic cell cycle",13,6,0.69,36,2.8e-05,2.8e-05,8.69565217391304
+"GO:0060294","cilium movement involved in cell motility",32,15,1.71,4,1.7e-11,4.2e-05,8.7719298245614
+"GO:0006486","protein glycosylation",117,18,6.24,40,4.5e-05,4.5e-05,2.88461538461538
+"GO:0034976","response to endoplasmic reticulum stress",139,30,7.41,5,3.5e-11,6.1e-05,4.04858299595142
+"GO:0007127","meiosis I",30,8,1.6,46,0.00013,8.4e-05,5
+"GO:0030970","retrograde protein transport, ER to cytosol",10,5,0.53,43,8.6e-05,8.6e-05,9.43396226415094
+"GO:0120316","sperm flagellum assembly",11,5,0.59,47,0.00015,0.00015,8.47457627118644
+"GO:0030317","flagellated sperm motility",23,10,1.23,11,1.1e-07,0.00024,8.13008130081301
+"GO:0061709","reticulophagy",18,6,0.96,48,0.00024,0.00024,6.25
+"GO:0018279","protein N-linked glycosylation via asparagine",22,5,1.17,69,0.00524,0.00081,4.27350427350427
+"GO:0003351","epithelial cilium movement involved in extracellular fluid movement",25,8,1.33,37,3e-05,0.00128,6.01503759398496
+"GO:0051177","meiotic sister chromatid cohesion",10,4,0.53,61,0.0013,0.0013,7.54716981132075
+"GO:0048793","pronephros development",116,13,6.18,79,0.00878,0.00133,2.10355987055016
+"GO:0070286","axonemal dynein complex assembly",17,5,0.91,62,0.00154,0.00154,5.49450549450549
+"GO:0015671","oxygen transport",11,4,0.59,64,0.00196,0.00196,6.77966101694915
+"GO:0007030","Golgi organization",77,11,4.11,67,0.00245,0.00245,2.67639902676399
+"GO:0006766","vitamin metabolic process",20,4,1.07,101,0.0196,0.00267,3.73831775700935
+"GO:0051784","negative regulation of nuclear division",15,3,0.8,145,0.0425,0.00284,3.75
+"GO:0000075","cell cycle checkpoint signaling",59,4,3.15,664,0.38628,0.00285,1.26984126984127
+"GO:0002757","immune response-activating signaling pathway",79,4,4.21,1219,0.61365,0.00286,0.950118764845606
+"GO:0006457","protein folding",135,17,7.2,58,0.00083,0.00363,2.36111111111111
+"GO:0007283","spermatogenesis",74,17,3.95,13,2.5e-07,0.00379,4.30379746835443
+"GO:0007286","spermatid development",25,9,1.33,24,3.1e-06,0.0051,6.76691729323308
+"GO:0007018","microtubule-based movement",173,32,9.22,6,5.3e-10,0.00543,3.470715835141
