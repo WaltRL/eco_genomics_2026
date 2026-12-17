@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0030198","extracellular matrix organization",121,7,1.26,1,0.00027,0.00086,5.55555555555556
+"GO:0032496","response to lipopolysaccharide",42,3,0.44,29,0.00944,0.00454,6.81818181818182
+"GO:0042402","biogenic amine catabolic process",11,2,0.11,20,0.00557,0.00557,18.1818181818182
+"GO:0006584","catecholamine metabolic process",12,2,0.13,24,0.00664,0.00664,15.3846153846154
+"GO:0007606","sensory perception of chemical stimulus",12,2,0.13,25,0.00664,0.00664,15.3846153846154
+"GO:0030574","collagen catabolic process",14,2,0.15,28,0.00903,0.00903,13.3333333333333
+"GO:0072528","pyrimidine-containing compound biosynthetic process",25,2,0.26,53,0.02764,0.01036,7.69230769230769
+"GO:0042102","positive regulation of T cell proliferation",16,2,0.17,33,0.01175,0.01175,11.7647058823529
+"GO:0042219","modified amino acid catabolic process",17,2,0.18,35,0.01323,0.01323,11.1111111111111
+"GO:0010556","regulation of macromolecule biosynthetic process",2119,19,22.08,1082,0.79807,0.0144,0.860507246376812
+"GO:0006796","phosphate-containing compound metabolic process",1323,10,13.79,1153,0.89485,0.01794,0.725163161711385
+"GO:0035239","tube morphogenesis",525,10,5.47,73,0.04747,0.02013,1.82815356489945
+"GO:0051216","cartilage development",144,5,1.5,38,0.01731,0.02019,3.33333333333333
+"GO:0050671","positive regulation of lymphocyte proliferation",18,3,0.19,4,8e-04,0.02044,15.7894736842105
+"GO:0050906","detection of stimulus involved in sensory perception",22,2,0.23,42,0.02172,0.02172,8.69565217391304
+"GO:0031669","cellular response to nutrient levels",61,3,0.64,49,0.02566,0.02566,4.6875
+"GO:0071805","potassium ion transmembrane transport",61,3,0.64,50,0.02566,0.02566,4.6875
+"GO:0001706","endoderm formation",25,2,0.26,54,0.02764,0.02764,7.69230769230769
+"GO:0000122","negative regulation of transcription by RNA polymerase II",225,6,2.34,59,0.03028,0.03028,2.56410256410256
+"GO:0006508","proteolysis",892,15,9.29,67,0.04435,0.03033,1.61463939720129
+"GO:0007155","cell adhesion",458,9,4.77,79,0.04987,0.03176,1.88679245283019
+"GO:0051603","proteolysis involved in protein catabolic process",478,6,4.98,678,0.38052,0.03447,1.20481927710843
+"GO:0045087","innate immune response",257,6,2.68,81,0.0521,0.03452,2.23880597014925
+"GO:0032501","multicellular organismal process",3485,43,36.31,185,0.11247,0.03493,1.18424676397687
+"GO:0002088","lens development in camera-type eye",45,3,0.47,30,0.0114,0.03598,6.38297872340426
+"GO:0042593","glucose homeostasis",34,2,0.35,75,0.04866,0.04866,5.71428571428571
+"GO:0032502","developmental process",3731,42,38.88,562,0.30302,0.04965,1.08024691358025
+"GO:0006766","vitamin metabolic process",20,2,0.21,39,0.01811,0.06053,9.52380952380952
+"GO:0031100","animal organ regeneration",20,2,0.21,40,0.01811,0.06053,9.52380952380952
+"GO:0061053","somite development",103,4,1.07,45,0.02254,0.06102,3.73831775700935

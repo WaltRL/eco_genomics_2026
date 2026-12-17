@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0032787","monocarboxylic acid metabolic process",295,18,15.64,718,0.3026,0.00024,1.15089514066496
+"GO:0006536","glutamate metabolic process",19,6,1.01,5,0.00033,0.00033,5.94059405940594
+"GO:0009074","aromatic amino acid family catabolic process",22,6,1.17,8,0.00078,0.00078,5.12820512820513
+"GO:0051693","actin filament capping",30,6,1.59,46,0.00433,0.00079,3.77358490566038
+"GO:0006082","organic acid metabolic process",526,43,27.89,36,0.00307,0.00092,1.54177124417354
+"GO:0006081","aldehyde metabolic process",45,8,2.39,28,0.00226,0.0012,3.34728033472803
+"GO:0006805","xenobiotic metabolic process",63,10,3.34,19,0.00164,0.00164,2.9940119760479
+"GO:0006730","one-carbon metabolic process",21,5,1.11,45,0.00413,0.00413,4.5045045045045
+"GO:0009110","vitamin biosynthetic process",14,4,0.74,49,0.00512,0.00512,5.40540540540541
+"GO:0001523","retinoid metabolic process",23,5,1.22,54,0.00626,0.00626,4.0983606557377
+"GO:0046653","tetrahydrofolate metabolic process",15,4,0.8,55,0.00669,0.00669,5
+"GO:0048009","insulin-like growth factor receptor signaling pathway",15,4,0.8,56,0.00669,0.00669,5
+"GO:0042445","hormone metabolic process",44,8,2.33,24,0.00194,0.00747,3.43347639484979
+"GO:0001935","endothelial cell proliferation",36,7,1.91,29,0.00248,0.0075,3.66492146596859
+"GO:0015850","organic hydroxy compound transport",66,8,3.5,132,0.02281,0.00753,2.28571428571429
+"GO:0051146","striated muscle cell differentiation",161,10,8.54,803,0.34964,0.00813,1.17096018735363
+"GO:0019432","triglyceride biosynthetic process",16,4,0.85,64,0.00855,0.00855,4.70588235294118
+"GO:0006544","glycine metabolic process",10,3,0.53,86,0.01346,0.01346,5.66037735849057
+"GO:0018198","peptidyl-cysteine modification",10,3,0.53,87,0.01346,0.01346,5.66037735849057
+"GO:0042359","vitamin D metabolic process",10,3,0.53,88,0.01346,0.01346,5.66037735849057
+"GO:0070189","kynurenine metabolic process",10,3,0.53,89,0.01346,0.01346,5.66037735849057
+"GO:0097306","cellular response to alcohol",10,3,0.53,90,0.01346,0.01346,5.66037735849057
+"GO:0034308","primary alcohol metabolic process",19,4,1.01,96,0.01605,0.01605,3.96039603960396
+"GO:0120254","olefinic compound metabolic process",29,5,1.54,99,0.017,0.017,3.24675324675325
+"GO:0030154","cell differentiation",2021,114,107.16,597,0.24409,0.01749,1.06382978723404
+"GO:0170038","proteinogenic amino acid biosynthetic process",40,5,2.12,234,0.05873,0.01775,2.35849056603774
+"GO:0006002","fructose 6-phosphate metabolic process",11,3,0.58,101,0.01778,0.01778,5.17241379310345
+"GO:0018345","protein palmitoylation",11,3,0.58,102,0.01778,0.01778,5.17241379310345
+"GO:1900107","regulation of nodal signaling pathway",11,3,0.58,103,0.01778,0.01778,5.17241379310345
+"GO:0010906","regulation of glucose metabolic process",20,4,1.06,110,0.01924,0.01924,3.77358490566038

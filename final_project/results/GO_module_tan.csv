@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0006955","immune response",563,48,13.83,7,3.3e-14,3.2e-07,3.470715835141
+"GO:0002376","immune system process",952,70,23.39,1,4.4e-17,2e-06,2.9927319367251
+"GO:0045087","innate immune response",280,28,6.88,11,2.8e-10,2.6e-05,4.06976744186047
+"GO:0002429","immune response-activating cell surface receptor signaling pathway",38,5,0.93,88,0.00224,1e-04,5.37634408602151
+"GO:0033209","tumor necrosis factor-mediated signaling pathway",11,4,0.27,52,1e-04,1e-04,14.8148148148148
+"GO:0016567","protein ubiquitination",401,24,9.85,45,5.5e-05,0.00015,2.43654822335025
+"GO:0042981","regulation of apoptotic process",379,27,9.31,18,7.3e-07,3e-04,2.90010741138561
+"GO:0001819","positive regulation of cytokine production",38,6,0.93,67,3e-04,0.00045,6.45161290322581
+"GO:0002753","cytoplasmic pattern recognition receptor signaling pathway",26,4,0.64,93,0.00349,0.00048,6.25
+"GO:0006516","glycoprotein catabolic process",18,4,0.44,75,0.00083,0.00083,9.09090909090909
+"GO:0006952","defense response",509,46,12.51,4,1.4e-14,0.00107,3.67705835331735
+"GO:0043123","positive regulation of canonical NF-kappaB signal transduction",54,6,1.33,85,0.00201,0.00201,4.51127819548872
+"GO:0009394","2'-deoxyribonucleotide metabolic process",12,3,0.29,90,0.00274,0.00274,10.3448275862069
+"GO:0042554","superoxide anion generation",13,3,0.32,95,0.0035,0.0035,9.375
+"GO:0050830","defense response to Gram-positive bacterium",13,3,0.32,96,0.0035,0.0035,9.375
+"GO:0042742","defense response to bacterium",78,9,1.92,54,0.00012,0.00361,4.6875
+"GO:0001818","negative regulation of cytokine production",14,3,0.34,100,0.00438,0.00438,8.8235294117647
+"GO:0045824","negative regulation of innate immune response",14,3,0.34,101,0.00438,0.00438,8.8235294117647
+"GO:0051607","defense response to virus",68,8,1.67,66,0.00025,0.00506,4.79041916167665
+"GO:0043122","regulation of canonical NF-kappaB signal transduction",80,11,1.97,21,3.9e-06,0.00509,5.58375634517767
+"GO:2001235","positive regulation of apoptotic signaling pathway",30,5,0.74,74,0.00075,0.0053,6.75675675675676
+"GO:0070536","protein K63-linked deubiquitination",15,3,0.37,105,0.00537,0.00537,8.10810810810811
+"GO:0031349","positive regulation of defense response",80,11,1.97,22,3.9e-06,0.00549,5.58375634517767
+"GO:0002218","activation of innate immune response",56,8,1.38,47,6.2e-05,0.00557,5.79710144927536
+"GO:0043161","proteasome-mediated ubiquitin-dependent protein catabolic process",255,16,6.27,72,0.00058,0.00626,2.5518341307815
+"GO:0030330","DNA damage response, signal transduction by p53 class mediator",16,3,0.39,108,0.00649,0.00649,7.69230769230769
+"GO:0001959","regulation of cytokine-mediated signaling pathway",17,3,0.42,112,0.00774,0.00774,7.14285714285714
+"GO:0006511","ubiquitin-dependent protein catabolic process",400,26,9.83,25,6.4e-06,0.00941,2.64496439471007
+"GO:0098609","cell-cell adhesion",315,17,7.74,86,0.00206,0.01064,2.19638242894057
+"GO:0006935","chemotaxis",155,11,3.81,81,0.00156,0.01197,2.88713910761155

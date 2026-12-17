@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0006027","glycosaminoglycan catabolic process",10,1,0.03,11,0.0286,0.029,33.3333333333333
+"GO:0007129","homologous chromosome pairing at meiosis",10,1,0.03,12,0.0286,0.029,33.3333333333333
+"GO:0007350","blastoderm segmentation",10,1,0.03,13,0.0286,0.029,33.3333333333333
+"GO:0008210","estrogen metabolic process",12,1,0.03,19,0.0343,0.034,33.3333333333333
+"GO:0031640","killing of cells of another organism",12,1,0.03,20,0.0343,0.034,33.3333333333333
+"GO:1901992","positive regulation of mitotic cell cycle phase transition",12,1,0.03,21,0.0343,0.034,33.3333333333333
+"GO:0042446","hormone biosynthetic process",13,1,0.04,26,0.0371,0.037,25
+"GO:0050830","defense response to Gram-positive bacterium",13,1,0.04,27,0.0371,0.037,25
+"GO:0045104","intermediate filament cytoskeleton organization",29,2,0.08,1,0.0032,0.039,25
+"GO:0000578","embryonic axis specification",14,1,0.04,31,0.0399,0.04,25
+"GO:0031145","anaphase-promoting complex-dependent catabolic process",14,1,0.04,32,0.0399,0.04,25
+"GO:0045109","intermediate filament organization",15,1,0.04,33,0.0427,0.043,25
+"GO:0006376","mRNA splice site recognition",17,1,0.05,39,0.0482,0.048,20
+"GO:0030216","keratinocyte differentiation",17,1,0.05,40,0.0482,0.048,20
+"GO:0006636","unsaturated fatty acid biosynthetic process",18,1,0.05,42,0.051,0.051,20
+"GO:0030071","regulation of mitotic metaphase/anaphase transition",18,1,0.05,43,0.051,0.051,20
+"GO:0050852","T cell receptor signaling pathway",18,1,0.05,44,0.051,0.051,20
+"GO:0003206","cardiac chamber morphogenesis",20,1,0.06,47,0.0565,0.056,16.6666666666667
+"GO:0009226","nucleotide-sugar biosynthetic process",20,1,0.06,48,0.0565,0.056,16.6666666666667
+"GO:0003171","atrioventricular valve development",21,1,0.06,51,0.0592,0.059,16.6666666666667
+"GO:0009948","anterior/posterior axis specification",22,1,0.06,54,0.062,0.062,16.6666666666667
+"GO:0048599","oocyte development",22,1,0.06,55,0.062,0.062,16.6666666666667
+"GO:0033044","regulation of chromosome organization",46,2,0.13,5,0.0078,0.063,15.3846153846154
+"GO:0006695","cholesterol biosynthetic process",24,1,0.07,60,0.0674,0.067,14.2857142857143
+"GO:2000045","regulation of G1/S transition of mitotic cell cycle",24,1,0.07,61,0.0674,0.067,14.2857142857143
+"GO:0050000","chromosome localization",25,1,0.07,64,0.0701,0.07,14.2857142857143
+"GO:0070918","regulatory ncRNA processing",26,1,0.08,66,0.0728,0.073,12.5
+"GO:2000241","regulation of reproductive process",29,1,0.08,69,0.0809,0.081,12.5
+"GO:0006826","iron ion transport",30,1,0.09,72,0.0836,0.084,11.1111111111111
+"GO:0060285","cilium-dependent cell motility",30,1,0.09,73,0.0836,0.084,11.1111111111111

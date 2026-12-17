@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0043123","positive regulation of canonical NF-kappaB signal transduction",54,3,0.1,10,0.00011,0.00011,30
+"GO:0009617","response to bacterium",148,6,0.26,1,1.7e-07,0.00071,23.0769230769231
+"GO:0006468","protein phosphorylation",562,6,0.99,13,0.00034,0.0014,6.06060606060606
+"GO:0071222","cellular response to lipopolysaccharide",36,2,0.06,20,0.0018,0.0018,33.3333333333333
+"GO:0055113","epiboly involved in gastrulation with mouth forming second",45,2,0.08,29,0.00281,0.00281,25
+"GO:0032956","regulation of actin cytoskeleton organization",182,3,0.32,33,0.00385,0.00447,9.375
+"GO:0042060","wound healing",115,2,0.2,71,0.01725,0.01725,10
+"GO:0034331","cell junction maintenance",10,1,0.02,72,0.01747,0.01747,50
+"GO:0019221","cytokine-mediated signaling pathway",118,2,0.21,74,0.0181,0.0181,9.52380952380952
+"GO:0006027","glycosaminoglycan catabolic process",11,1,0.02,76,0.0192,0.0192,50
+"GO:0043124","negative regulation of canonical NF-kappaB signal transduction",12,1,0.02,77,0.02093,0.02093,50
+"GO:0043122","regulation of canonical NF-kappaB signal transduction",80,5,0.14,2,2.4e-07,0.02189,35.7142857142857
+"GO:0033120","positive regulation of RNA splicing",13,1,0.02,82,0.02265,0.02265,50
+"GO:0050830","defense response to Gram-positive bacterium",13,1,0.02,83,0.02265,0.02265,50
+"GO:0031349","positive regulation of defense response",80,2,0.14,48,0.00863,0.02348,14.2857142857143
+"GO:0060396","growth hormone receptor signaling pathway",14,1,0.02,85,0.02438,0.02438,50
+"GO:0006939","smooth muscle contraction",15,1,0.03,92,0.02609,0.02609,33.3333333333333
+"GO:0031640","killing of cells of another organism",15,1,0.03,93,0.02609,0.02609,33.3333333333333
+"GO:0034067","protein localization to Golgi apparatus",15,1,0.03,94,0.02609,0.02609,33.3333333333333
+"GO:0036342","post-anal tail morphogenesis",15,1,0.03,95,0.02609,0.02609,33.3333333333333
+"GO:0003140","determination of left/right asymmetry in lateral mesoderm",17,1,0.03,101,0.02952,0.02952,33.3333333333333
+"GO:0010824","regulation of centrosome duplication",17,1,0.03,102,0.02952,0.02952,33.3333333333333
+"GO:0021872","forebrain generation of neurons",17,1,0.03,103,0.02952,0.02952,33.3333333333333
+"GO:0035469","determination of pancreatic left/right asymmetry",17,1,0.03,104,0.02952,0.02952,33.3333333333333
+"GO:0046777","protein autophosphorylation",17,1,0.03,105,0.02952,0.02952,33.3333333333333
+"GO:0048264","determination of ventral identity",17,1,0.03,106,0.02952,0.02952,33.3333333333333
+"GO:0060287","epithelial cilium movement involved in determination of left/right asymmetry",17,1,0.03,107,0.02952,0.02952,33.3333333333333
+"GO:0033077","T cell differentiation in thymus",18,1,0.03,109,0.03124,0.03124,33.3333333333333
+"GO:0043066","negative regulation of apoptotic process",160,2,0.28,111,0.0319,0.0319,7.14285714285714
+"GO:0090504","epiboly",66,3,0.12,11,2e-04,0.03348,25

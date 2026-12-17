@@ -1,13 +1,13 @@
 --------------------------------------------------------------------------------
-  #Final Project - Zebra Fish Transcriptomics Analysis
-  --------------------------------------------------------------------------------
+#Final Project - Zebra Fish Transcriptomics Analysis
+--------------------------------------------------------------------------------
   
-  #Canva Link for Figures: https://canva.link/u71fid4tng8kdgx
-  
-  
+#Canva Link for Figures: https://canva.link/u71fid4tng8kdgx
   
   
-  ### PART 1: Creating Counts Matrix -----------------------------------------------
+  
+  
+### PART 1: Creating Counts Matrix -----------------------------------------------
 
 graphics.off()
 

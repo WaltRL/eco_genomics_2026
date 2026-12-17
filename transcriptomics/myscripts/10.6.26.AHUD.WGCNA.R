@@ -104,7 +104,7 @@ norm.counts <- assay(dds_norm) %>%
   t()
 
 
-# 4. Network Construction  ---------------------------------------------------
+# Network Construction  ---------------------------------------------------
 # Choose a set of soft-thresholding powers
 power <- c(c(1:10), seq(from = 12, to = 50, by = 2))
 
@@ -143,8 +143,6 @@ grid.arrange(a1, a2, nrow = 2)
 norm.counts[] <- sapply(norm.counts, as.numeric)
 
 soft_power_6 <- 6 # should try running with 7 based on R^2
-soft_power_8 <- 8
-soft_power_4 <- 4
 temp_cor <- cor
 cor <- WGCNA::cor # use the 'cor' function from the WGCNA package
 

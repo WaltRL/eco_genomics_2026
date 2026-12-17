@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0006412","translation",434,22,2.36,1,4.1e-16,8.9e-10,9.32203389830508
+"GO:0032543","mitochondrial translation",38,7,0.21,3,1.1e-09,1.1e-09,33.3333333333333
+"GO:0006099","tricarboxylic acid cycle",24,3,0.13,16,0.00029,0.00029,23.0769230769231
+"GO:0032981","mitochondrial respiratory chain complex I assembly",24,3,0.13,17,0.00029,0.00029,23.0769230769231
+"GO:0007005","mitochondrion organization",193,13,1.05,2,2.8e-11,0.00068,12.3809523809524
+"GO:0042407","cristae formation",13,2,0.07,27,0.00218,0.00218,28.5714285714286
+"GO:0045039","protein insertion into mitochondrial inner membrane",13,2,0.07,28,0.00218,0.00218,28.5714285714286
+"GO:0051646","mitochondrion localization",18,2,0.1,35,0.0042,0.0042,20
+"GO:0008637","apoptotic mitochondrial changes",28,2,0.15,42,0.01003,0.01003,13.3333333333333
+"GO:0017004","cytochrome complex assembly",28,2,0.15,43,0.01003,0.01003,13.3333333333333
+"GO:0051204","protein insertion into mitochondrial membrane",15,3,0.08,11,6.6e-05,0.01052,37.5
+"GO:0002183","cytoplasmic translational initiation",32,2,0.17,45,0.01297,0.01297,11.7647058823529
+"GO:0045727","positive regulation of translation",35,2,0.19,47,0.0154,0.0154,10.5263157894737
+"GO:0072655","establishment of protein localization to mitochondrion",50,6,0.27,5,2.7e-07,0.02005,22.2222222222222
+"GO:0006457","protein folding",131,4,0.71,37,0.00556,0.02265,5.63380281690141
+"GO:0017148","negative regulation of translation",45,2,0.24,49,0.02475,0.02475,8.33333333333333
+"GO:0070585","protein localization to mitochondrion",38,5,0.21,7,1.8e-06,0.02536,23.8095238095238
+"GO:0006414","translational elongation",54,2,0.29,55,0.03468,0.03468,6.89655172413793
+"GO:0007007","inner mitochondrial membrane organization",34,5,0.18,6,1e-06,0.04025,27.7777777777778
+"GO:0006086","pyruvate decarboxylation to acetyl-CoA",10,1,0.05,60,0.05301,0.05301,20
+"GO:0006670","sphingosine metabolic process",10,1,0.05,61,0.05301,0.05301,20
+"GO:0032481","positive regulation of type I interferon production",10,1,0.05,62,0.05301,0.05301,20
+"GO:0051131","chaperone-mediated protein complex assembly",10,1,0.05,63,0.05301,0.05301,20
+"GO:0060297","regulation of sarcomere organization",10,1,0.05,64,0.05301,0.05301,20
+"GO:0072350","tricarboxylic acid metabolic process",10,1,0.05,65,0.05301,0.05301,20
+"GO:0090022","regulation of neutrophil chemotaxis",10,1,0.05,66,0.05301,0.05301,20
+"GO:0008210","estrogen metabolic process",12,1,0.07,70,0.06328,0.06328,14.2857142857143
+"GO:0009080","pyruvate family amino acid catabolic process",12,1,0.07,71,0.06328,0.06328,14.2857142857143
+"GO:0009083","branched-chain amino acid catabolic process",12,1,0.07,72,0.06328,0.06328,14.2857142857143
+"GO:0061337","cardiac conduction",12,1,0.07,73,0.06328,0.06328,14.2857142857143

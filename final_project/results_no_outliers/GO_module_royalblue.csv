@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0170033","L-amino acid metabolic process",122,8,0.57,8,9.4e-08,0.00049,14.0350877192982
+"GO:0009068","aspartate family amino acid catabolic process",10,2,0.05,63,0.00096,0.00096,40
+"GO:0032261","purine nucleotide salvage",10,2,0.05,64,0.00096,0.00096,40
+"GO:0033539","fatty acid beta-oxidation using acyl-CoA dehydrogenase",10,2,0.05,65,0.00096,0.00096,40
+"GO:0043174","nucleoside salvage",10,2,0.05,66,0.00096,0.00096,40
+"GO:0046500","S-adenosylmethionine metabolic process",10,2,0.05,67,0.00096,0.00096,40
+"GO:0170038","proteinogenic amino acid biosynthetic process",40,4,0.19,35,3.6e-05,0.0011,21.0526315789474
+"GO:0009070","serine family amino acid biosynthetic process",13,2,0.06,73,0.00165,0.00165,33.3333333333333
+"GO:0046129","purine ribonucleoside biosynthetic process",13,2,0.06,74,0.00165,0.00165,33.3333333333333
+"GO:0051289","protein homotetramerization",13,2,0.06,75,0.00165,0.00165,33.3333333333333
+"GO:0006144","purine nucleobase metabolic process",19,2,0.09,90,0.00354,0.00354,22.2222222222222
+"GO:0006730","one-carbon metabolic process",21,2,0.1,93,0.00433,0.00433,20
+"GO:0006094","gluconeogenesis",23,2,0.11,96,0.00518,0.00518,18.1818181818182
+"GO:0044272","sulfur compound biosynthetic process",66,6,0.31,15,6.2e-07,0.00536,19.3548387096774
+"GO:0006099","tricarboxylic acid cycle",24,2,0.11,98,0.00563,0.00563,18.1818181818182
+"GO:0043648","dicarboxylic acid metabolic process",48,3,0.23,72,0.00148,0.00792,13.0434782608696
+"GO:0016053","organic acid biosynthetic process",151,6,0.71,42,7.4e-05,0.00871,8.45070422535211
+"GO:0046128","purine ribonucleoside metabolic process",15,3,0.07,37,4.3e-05,0.00909,42.8571428571429
+"GO:0170041","non-proteinogenic amino acid metabolic process",33,2,0.16,114,0.01049,0.01049,12.5
+"GO:0000096","sulfur amino acid metabolic process",19,3,0.09,44,9.1e-05,0.01361,33.3333333333333
+"GO:0009152","purine ribonucleotide biosynthetic process",87,5,0.41,40,5.4e-05,0.01518,12.1951219512195
+"GO:0006096","glycolytic process",42,2,0.2,123,0.01665,0.01665,10
+"GO:0009116","nucleoside metabolic process",25,4,0.12,21,5.2e-06,0.0178,33.3333333333333
+"GO:0000097","sulfur amino acid biosynthetic process",14,2,0.07,79,0.00191,0.01841,28.5714285714286
+"GO:0170039","proteinogenic amino acid metabolic process",125,8,0.59,10,1.1e-07,0.02079,13.5593220338983
+"GO:0009069","serine family amino acid metabolic process",23,3,0.11,52,0.00016,0.02259,27.2727272727273
+"GO:0006754","ATP biosynthetic process",32,2,0.15,112,0.00988,0.023,13.3333333333333
+"GO:0170034","L-amino acid biosynthetic process",35,3,0.16,59,0.00058,0.02707,18.75
+"GO:0009072","aromatic amino acid metabolic process",28,2,0.13,106,0.00762,0.02752,15.3846153846154
+"GO:0007156","homophilic cell adhesion via plasma membrane adhesion molecules",58,2,0.27,151,0.03047,0.03047,7.40740740740741

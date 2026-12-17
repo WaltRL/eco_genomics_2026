@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0071222","cellular response to lipopolysaccharide",36,4,0.13,23,8.6e-06,8.6e-06,30.7692307692308
+"GO:0043123","positive regulation of canonical NF-kappaB signal transduction",54,4,0.2,36,4.4e-05,4.4e-05,20
+"GO:0042742","defense response to bacterium",78,5,0.29,24,9.3e-06,8.5e-05,17.2413793103448
+"GO:0043124","negative regulation of canonical NF-kappaB signal transduction",12,2,0.04,55,0.00085,0.00085,50
+"GO:0043122","regulation of canonical NF-kappaB signal transduction",80,8,0.29,7,4.3e-10,0.00105,27.5862068965517
+"GO:0031349","positive regulation of defense response",80,4,0.29,46,0.00021,0.00109,13.7931034482759
+"GO:0045824","negative regulation of innate immune response",14,2,0.05,58,0.00117,0.00117,40
+"GO:0006955","immune response",563,13,2.06,11,7.7e-08,0.00176,6.31067961165049
+"GO:0009617","response to bacterium",148,11,0.54,6,4.4e-12,0.003,20.3703703703704
+"GO:0045087","innate immune response",280,9,1.03,13,6.8e-07,0.00344,8.7378640776699
+"GO:0019221","cytokine-mediated signaling pathway",118,5,0.43,38,6.9e-05,0.00367,11.6279069767442
+"GO:0050728","negative regulation of inflammatory response",26,2,0.1,67,0.00405,0.00405,20
+"GO:0002833","positive regulation of response to biotic stimulus",68,3,0.25,64,0.00197,0.00706,12
+"GO:0002429","immune response-activating cell surface receptor signaling pathway",38,2,0.14,71,0.00852,0.00852,14.2857142857143
+"GO:0055113","epiboly involved in gastrulation with mouth forming second",45,2,0.17,77,0.0118,0.0118,11.7647058823529
+"GO:0032956","regulation of actin cytoskeleton organization",182,3,0.67,100,0.029,0.01933,4.47761194029851
+"GO:0120036","plasma membrane bounded cell projection organization",882,5,3.23,315,0.22054,0.02497,1.54798761609907
+"GO:1901532","regulation of hematopoietic progenitor cell differentiation",36,2,0.13,70,0.00767,0.03544,15.3846153846154
+"GO:0006468","protein phosphorylation",562,6,2.06,85,0.01629,0.03596,2.9126213592233
+"GO:0034331","cell junction maintenance",10,1,0.04,108,0.03609,0.03609,25
+"GO:0071345","cellular response to cytokine stimulus",131,6,0.48,22,7.9e-06,0.03925,12.5
+"GO:0006027","glycosaminoglycan catabolic process",11,1,0.04,111,0.03962,0.03962,25
+"GO:0033209","tumor necrosis factor-mediated signaling pathway",11,1,0.04,112,0.03962,0.03962,25
+"GO:0050688","regulation of defense response to virus",11,1,0.04,113,0.03962,0.03962,25
+"GO:0045088","regulation of innate immune response",92,5,0.34,33,2.1e-05,0.03999,14.7058823529412
+"GO:0009615","response to virus",80,2,0.29,106,0.03474,0.04251,6.89655172413793
+"GO:0032496","response to lipopolysaccharide",50,5,0.18,17,1e-06,0.04635,27.7777777777778
+"GO:0021551","central nervous system morphogenesis",13,1,0.05,118,0.04666,0.04666,20
+"GO:0033120","positive regulation of RNA splicing",13,1,0.05,119,0.04666,0.04666,20
+"GO:0050830","defense response to Gram-positive bacterium",13,1,0.05,120,0.04666,0.04666,20

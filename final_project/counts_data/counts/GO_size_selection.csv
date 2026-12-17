@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0006614","SRP-dependent cotranslational protein targeting to membrane",15,12,1.52,5,3.8e-10,3.8e-10,7.89473684210526
+"GO:0006888","endoplasmic reticulum to Golgi vesicle-mediated transport",86,33,8.71,1,3.2e-12,1.8e-08,3.78874856486797
+"GO:0034976","response to endoplasmic reticulum stress",140,38,14.18,7,8.8e-09,1.2e-05,2.67983074753174
+"GO:0030968","endoplasmic reticulum unfolded protein response",40,14,4.05,9,2e-05,2e-05,3.45679012345679
+"GO:0090114","COPII-coated vesicle budding",18,9,1.82,10,2.3e-05,2.3e-05,4.94505494505495
+"GO:0006620","post-translational protein targeting to endoplasmic reticulum membrane",10,6,1.01,21,0.00016,0.00016,5.94059405940594
+"GO:0065002","intracellular protein transmembrane transport",21,7,2.13,59,0.00348,0.00016,3.28638497652582
+"GO:0055085","transmembrane transport",677,100,68.56,16,5.8e-05,0.00025,1.4585764294049
+"GO:0010466","negative regulation of peptidase activity",45,13,4.56,27,0.00037,0.00037,2.85087719298246
+"GO:0036503","ERAD pathway",79,21,8,12,2.6e-05,0.00039,2.625
+"GO:0018279","protein N-linked glycosylation via asparagine",21,6,2.13,98,0.01523,0.00046,2.8169014084507
+"GO:0007030","Golgi organization",77,18,7.8,28,0.00055,0.00055,2.30769230769231
+"GO:0006487","protein N-linked glycosylation",61,17,6.18,18,7.9e-05,0.00067,2.75080906148867
+"GO:0061709","reticulophagy",17,7,1.72,33,0.00084,0.00084,4.06976744186047
+"GO:0042886","amide transport",41,9,4.15,115,0.01937,0.00084,2.16867469879518
+"GO:0006890","retrograde vesicle-mediated transport, Golgi to endoplasmic reticulum",32,10,3.24,34,0.00088,0.00088,3.08641975308642
+"GO:0035725","sodium ion transmembrane transport",51,16,5.16,11,2.6e-05,0.00098,3.10077519379845
+"GO:0031669","cellular response to nutrient levels",61,6,6.18,1361,0.59268,0.00104,0.970873786407767
+"GO:0006486","protein glycosylation",108,22,10.94,36,0.00106,0.00106,2.0109689213894
+"GO:0045143","homologous chromosome segregation",10,5,1.01,44,0.00172,0.00172,4.95049504950495
+"GO:0036269","swimming behavior",80,17,8.1,49,0.00235,0.00235,2.09876543209877
+"GO:0009152","purine ribonucleotide biosynthetic process",87,13,8.81,362,0.09844,0.00249,1.47559591373439
+"GO:0071391","cellular response to estrogen stimulus",20,7,2.03,50,0.00254,0.00254,3.44827586206897
+"GO:0035459","vesicle cargo loading",11,5,1.11,54,0.00289,0.00289,4.5045045045045
+"GO:0045048","protein insertion into ER membrane",23,6,2.33,132,0.0238,0.0029,2.57510729613734
+"GO:0032446","protein modification by small protein conjugation",426,35,43.14,2269,0.92442,0.00303,0.81131200741771
+"GO:0051668","localization within membrane",255,43,25.82,29,0.00055,0.0037,1.66537567776917
+"GO:0043436","oxoacid metabolic process",478,59,48.41,244,0.06219,0.00376,1.21875645527784
+"GO:0006418","tRNA aminoacylation for protein translation",39,10,3.95,62,0.00449,0.00449,2.53164556962025
+"GO:0007417","central nervous system development",525,60,53.17,544,0.17387,0.00461,1.12845589618206

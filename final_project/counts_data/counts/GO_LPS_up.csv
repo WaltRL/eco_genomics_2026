@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0006955","immune response",341,30,7.84,1,2e-10,3.1e-07,3.8265306122449
+"GO:0071222","cellular response to lipopolysaccharide",25,7,0.58,16,1e-06,1e-06,12.0689655172414
+"GO:0043525","positive regulation of neuron apoptotic process",21,5,0.48,38,9.3e-05,9.3e-05,10.4166666666667
+"GO:1901222","regulation of non-canonical NF-kappaB signal transduction",17,4,0.39,53,0.00051,0.00051,10.2564102564103
+"GO:0071345","cellular response to cytokine stimulus",100,11,2.3,26,1.7e-05,0.00057,4.78260869565217
+"GO:0042742","defense response to bacterium",58,7,1.33,51,0.00034,0.00059,5.26315789473684
+"GO:0009615","response to virus",54,5,1.24,106,0.00779,0.00126,4.03225806451613
+"GO:0031640","killing of cells of another organism",10,3,0.23,67,0.00128,0.00128,13.0434782608696
+"GO:0043124","negative regulation of canonical NF-kappaB signal transduction",11,3,0.25,72,0.00173,0.00173,12
+"GO:0019221","cytokine-mediated signaling pathway",92,8,2.12,66,0.00122,0.00591,3.77358490566038
+"GO:0035675","neuromast hair cell development",17,3,0.39,99,0.00643,0.00643,7.69230769230769
+"GO:0085029","extracellular matrix assembly",17,3,0.39,100,0.00643,0.00643,7.69230769230769
+"GO:0006915","apoptotic process",414,27,9.52,15,8.9e-07,0.00705,2.83613445378151
+"GO:0043066","negative regulation of apoptotic process",117,8,2.69,93,0.0055,0.00728,2.97397769516729
+"GO:0002429","immune response-activating cell surface receptor signaling pathway",20,3,0.46,109,0.01025,0.01025,6.52173913043478
+"GO:1904263","positive regulation of TORC1 signaling",21,3,0.48,113,0.01176,0.01176,6.25
+"GO:0043123","positive regulation of canonical NF-kappaB signal transduction",39,4,0.9,114,0.01193,0.01193,4.44444444444444
+"GO:0032496","response to lipopolysaccharide",33,9,0.76,9,3.7e-08,0.01272,11.8421052631579
+"GO:0070936","protein K48-linked ubiquitination",22,3,0.51,117,0.01339,0.01339,5.88235294117647
+"GO:0007266","Rho protein signal transduction",57,4,1.31,171,0.04171,0.0151,3.05343511450382
+"GO:0045088","regulation of innate immune response",69,8,1.59,44,0.00017,0.01637,5.0314465408805
+"GO:0032456","endocytic recycling",45,4,1.04,126,0.01943,0.01943,3.84615384615385
+"GO:0007254","JNK cascade",33,3,0.76,165,0.03947,0.0209,3.94736842105263
+"GO:0006026","aminoglycan catabolic process",10,2,0.23,127,0.02098,0.02098,8.69565217391304
+"GO:0006958","complement activation, classical pathway",10,2,0.23,128,0.02098,0.02098,8.69565217391304
+"GO:2000404","regulation of T cell migration",10,2,0.23,129,0.02098,0.02098,8.69565217391304
+"GO:0000281","mitotic cytokinesis",26,3,0.6,132,0.02114,0.02114,5
+"GO:0030593","neutrophil chemotaxis",26,3,0.6,133,0.02114,0.02114,5
+"GO:0000272","polysaccharide catabolic process",15,2,0.35,174,0.04542,0.02293,5.71428571428571
+"GO:0051648","vesicle localization",74,2,1.7,798,0.51074,0.02307,1.17647058823529

@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0006614","SRP-dependent cotranslational protein targeting to membrane",15,5,0.23,2,2.3e-06,2.3e-06,21.7391304347826
+"GO:0090114","COPII-coated vesicle budding",18,4,0.28,22,0.00015,0.00015,14.2857142857143
+"GO:0048532","anatomical structure arrangement",10,3,0.16,27,0.00041,0.00041,18.75
+"GO:0015780","nucleotide-sugar transmembrane transport",11,3,0.17,33,0.00056,0.00056,17.6470588235294
+"GO:0035459","vesicle cargo loading",11,3,0.17,34,0.00056,0.00056,17.6470588235294
+"GO:0006376","mRNA splice site recognition",17,3,0.26,53,0.00215,0.00215,11.5384615384615
+"GO:0030968","endoplasmic reticulum unfolded protein response",40,4,0.62,61,0.00336,0.00336,6.45161290322581
+"GO:0006413","translational initiation",94,6,1.46,62,0.00346,0.00346,4.10958904109589
+"GO:0065002","intracellular protein transmembrane transport",21,3,0.33,64,0.00402,0.00402,9.09090909090909
+"GO:0006620","post-translational protein targeting to endoplasmic reticulum membrane",10,2,0.16,79,0.01,0.01,12.5
+"GO:0010882","regulation of cardiac muscle contraction by calcium ion signaling",10,2,0.16,80,0.01,0.01,12.5
+"GO:0030970","retrograde protein transport, ER to cytosol",10,2,0.16,81,0.01,0.01,12.5
+"GO:0006974","DNA damage response",415,11,6.46,150,0.06001,0.01021,1.70278637770898
+"GO:0006886","intracellular protein transport",328,17,5.11,9,1.5e-05,0.01043,3.32681017612524
+"GO:0006405","RNA export from nucleus",44,4,0.69,67,0.00476,0.01192,5.79710144927536
+"GO:0045048","protein insertion into ER membrane",23,3,0.36,71,0.00523,0.012,8.33333333333333
+"GO:0006415","translational termination",11,2,0.17,86,0.0121,0.0121,11.7647058823529
+"GO:0016075","rRNA catabolic process",11,2,0.17,87,0.0121,0.0121,11.7647058823529
+"GO:0021692","cerebellar Purkinje cell layer morphogenesis",11,2,0.17,88,0.0121,0.0121,11.7647058823529
+"GO:0033157","regulation of intracellular protein transport",11,2,0.17,89,0.0121,0.0121,11.7647058823529
+"GO:0000398","mRNA splicing, via spliceosome",230,14,3.58,7,1.4e-05,0.01355,3.91061452513966
+"GO:0072344","rescue of stalled ribosome",12,2,0.19,93,0.01437,0.01437,10.5263157894737
+"GO:0021695","cerebellar cortex development",18,3,0.28,56,0.00255,0.01543,10.7142857142857
+"GO:0022618","protein-RNA complex assembly",118,10,1.84,10,1.5e-05,0.01688,5.43478260869565
+"GO:0045727","positive regulation of translation",35,3,0.54,102,0.01688,0.01688,5.55555555555556
+"GO:0006417","regulation of translation",143,10,2.23,20,7.9e-05,0.01699,4.48430493273543
+"GO:0006338","chromatin remodeling",222,7,3.46,149,0.05884,0.01767,2.02312138728324
+"GO:0032968","positive regulation of transcription elongation by RNA polymerase II",14,2,0.22,104,0.01941,0.01941,9.09090909090909
+"GO:0036503","ERAD pathway",79,6,1.23,45,0.00143,0.02178,4.8780487804878
+"GO:0071025","RNA surveillance",22,2,0.34,132,0.04544,0.03079,5.88235294117647

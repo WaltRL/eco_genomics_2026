@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0010466","negative regulation of peptidase activity",45,10,1.73,1,6e-06,6e-06,5.78034682080925
+"GO:0072330","monocarboxylic acid biosynthetic process",83,12,3.18,9,7.1e-05,0.00033,3.77358490566038
+"GO:0006869","lipid transport",185,18,7.09,13,0.00027,0.00058,2.53878702397743
+"GO:1902476","chloride transmembrane transport",29,6,1.11,20,0.00069,0.00069,5.40540540540541
+"GO:0009152","purine ribonucleotide biosynthetic process",87,9,3.34,50,0.00601,0.00098,2.69461077844311
+"GO:1990573","potassium ion import across plasma membrane",23,5,0.88,25,0.00154,0.00154,5.68181818181818
+"GO:0010565","regulation of ketone metabolic process",31,4,1.19,141,0.0296,0.00271,3.36134453781513
+"GO:0009725","response to hormone",206,13,7.9,204,0.05386,0.00517,1.64556962025316
+"GO:0007160","cell-matrix adhesion",56,7,2.15,41,0.00532,0.00532,3.25581395348837
+"GO:0090150","establishment of protein localization to membrane",118,9,4.52,158,0.03747,0.00543,1.99115044247788
+"GO:0032496","response to lipopolysaccharide",42,5,1.61,114,0.02147,0.00547,3.1055900621118
+"GO:0019367","fatty acid elongation, saturated fatty acid",10,3,0.38,42,0.00549,0.00549,7.89473684210526
+"GO:0030007","intracellular potassium ion homeostasis",10,3,0.38,43,0.00549,0.00549,7.89473684210526
+"GO:0034625","fatty acid elongation, monounsaturated fatty acid",10,3,0.38,44,0.00549,0.00549,7.89473684210526
+"GO:0034626","fatty acid elongation, polyunsaturated fatty acid",10,3,0.38,45,0.00549,0.00549,7.89473684210526
+"GO:0045776","negative regulation of blood pressure",10,3,0.38,46,0.00549,0.00549,7.89473684210526
+"GO:0120316","sperm flagellum assembly",10,3,0.38,47,0.00549,0.00549,7.89473684210526
+"GO:0006883","intracellular sodium ion homeostasis",11,3,0.42,55,0.00734,0.00734,7.14285714285714
+"GO:0033627","cell adhesion mediated by integrin",21,4,0.81,56,0.0076,0.0076,4.93827160493827
+"GO:0019827","stem cell population maintenance",22,4,0.84,67,0.00901,0.00901,4.76190476190476
+"GO:0001964","startle response",12,3,0.46,68,0.00951,0.00951,6.52173913043478
+"GO:0016082","synaptic vesicle priming",12,3,0.46,69,0.00951,0.00951,6.52173913043478
+"GO:0048251","elastic fiber assembly",12,3,0.46,70,0.00951,0.00951,6.52173913043478
+"GO:1902036","regulation of hematopoietic stem cell differentiation",23,4,0.88,73,0.01058,0.01058,4.54545454545455
+"GO:0036376","sodium ion export across plasma membrane",13,3,0.5,81,0.01202,0.01202,6
+"GO:0046039","GTP metabolic process",13,3,0.5,82,0.01202,0.01202,6
+"GO:0046164","alcohol catabolic process",13,3,0.5,83,0.01202,0.01202,6
+"GO:0015850","organic hydroxy compound transport",63,6,2.42,149,0.03316,0.01228,2.47933884297521
+"GO:0048278","vesicle docking",24,4,0.92,85,0.01232,0.01232,4.34782608695652
+"GO:0072348","sulfur compound transport",24,4,0.92,86,0.01232,0.01232,4.34782608695652

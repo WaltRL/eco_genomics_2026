@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0006614","SRP-dependent cotranslational protein targeting to membrane",15,13,1.8,4,8.7e-11,8.7e-11,7.22222222222222
+"GO:0006888","endoplasmic reticulum to Golgi vesicle-mediated transport",86,36,10.34,3,2.6e-12,5.1e-09,3.4816247582205
+"GO:0045143","homologous chromosome segregation",10,7,1.2,12,3.1e-05,3.1e-05,5.83333333333333
+"GO:0070192","chromosome organization involved in meiotic cell cycle",13,8,1.56,14,3.2e-05,3.2e-05,5.12820512820513
+"GO:0034976","response to endoplasmic reticulum stress",140,40,16.83,7,9.3e-08,5.6e-05,2.3767082590612
+"GO:0090114","COPII-coated vesicle budding",18,9,2.16,16,9e-05,9e-05,4.16666666666667
+"GO:0006890","retrograde vesicle-mediated transport, Golgi to endoplasmic reticulum",32,12,3.85,20,2e-04,2e-04,3.11688311688312
+"GO:0036503","ERAD pathway",79,24,9.5,9,1.1e-05,0.00035,2.52631578947368
+"GO:0061709","reticulophagy",17,8,2.04,31,0.00038,0.00038,3.92156862745098
+"GO:0006620","post-translational protein targeting to endoplasmic reticulum membrane",10,6,1.2,32,0.00041,0.00041,5
+"GO:0065002","intracellular protein transmembrane transport",21,7,2.52,108,0.00905,0.00041,2.77777777777778
+"GO:0002009","morphogenesis of an epithelium",386,57,46.41,293,0.0573,6e-04,1.22818358112476
+"GO:0045048","protein insertion into ER membrane",23,9,2.77,36,0.00086,8e-04,3.24909747292419
+"GO:0045047","protein targeting to ER",26,19,3.13,1,8.5e-13,0.00091,6.0702875399361
+"GO:0018279","protein N-linked glycosylation via asparagine",21,7,2.52,109,0.00905,0.00102,2.77777777777778
+"GO:0071391","cellular response to estrogen stimulus",20,8,2.4,40,0.00142,0.00142,3.33333333333333
+"GO:0007417","central nervous system development",525,72,63.12,498,0.12625,0.00149,1.14068441064639
+"GO:0006418","tRNA aminoacylation for protein translation",39,12,4.69,42,0.00152,0.00152,2.55863539445629
+"GO:0032233","positive regulation of actin filament bundle assembly",17,5,2.04,250,0.0448,0.00173,2.45098039215686
+"GO:0030968","endoplasmic reticulum unfolded protein response",40,12,4.81,49,0.00193,0.00193,2.49480249480249
+"GO:0006487","protein N-linked glycosylation",61,21,7.33,8,4.3e-06,0.00228,2.86493860845839
+"GO:0006465","signal peptide processing",10,5,1.2,66,0.00373,0.00373,4.16666666666667
+"GO:0030970","retrograde protein transport, ER to cytosol",10,5,1.2,67,0.00373,0.00373,4.16666666666667
+"GO:0070972","protein localization to endoplasmic reticulum",10,5,1.2,68,0.00373,0.00373,4.16666666666667
+"GO:0007030","Golgi organization",77,18,9.26,73,0.00386,0.00386,1.9438444924406
+"GO:0006486","protein glycosylation",108,23,12.99,78,0.00423,0.00423,1.77059276366436
+"GO:0016477","cell migration",557,78,66.97,367,0.08223,0.00445,1.16470061221442
+"GO:0048706","embryonic skeletal system development",141,25,16.95,205,0.02937,0.00533,1.47492625368732
+"GO:0051310","metaphase chromosome alignment",19,5,2.28,321,0.06887,0.0054,2.19298245614035
+"GO:0048821","erythrocyte development",50,11,6.01,208,0.03262,0.00545,1.83028286189684

@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0015671","oxygen transport",11,7,0.28,4,2.2e-09,2.2e-09,25
+"GO:0048821","erythrocyte development",55,11,1.42,9,1.3e-07,1.3e-07,7.74647887323944
+"GO:0070830","bicellular tight junction assembly",35,9,0.9,10,1.8e-07,1.8e-07,10
+"GO:0010466","negative regulation of peptidase activity",55,10,1.42,15,1.2e-06,1.2e-06,7.04225352112676
+"GO:0048251","elastic fiber assembly",12,5,0.31,22,7.6e-06,7.6e-06,16.1290322580645
+"GO:0008544","epidermis development",100,12,2.58,24,9.9e-06,2.5e-05,4.65116279069767
+"GO:0035162","embryonic hemopoiesis",86,11,2.22,27,1.3e-05,5e-05,4.95495495495495
+"GO:0051014","actin filament severing",17,5,0.44,31,5.3e-05,5.3e-05,11.3636363636364
+"GO:0071385","cellular response to glucocorticoid stimulus",10,4,0.26,33,8.1e-05,8.1e-05,15.3846153846154
+"GO:0031424","keratinization",11,4,0.28,38,0.00012,0.00012,14.2857142857143
+"GO:0045646","regulation of erythrocyte differentiation",13,4,0.34,43,0.00026,0.00026,11.7647058823529
+"GO:0045104","intermediate filament cytoskeleton organization",31,6,0.8,36,0.00012,0.00035,7.5
+"GO:0002009","morphogenesis of an epithelium",435,23,11.23,55,0.00094,0.00042,2.04808548530721
+"GO:0044331","cell-cell adhesion mediated by cadherin",26,5,0.67,49,0.00047,0.00047,7.46268656716418
+"GO:0034332","adherens junction organization",27,5,0.7,52,0.00056,0.00056,7.14285714285714
+"GO:0009725","response to hormone",231,12,5.96,136,0.01699,6e-04,2.01342281879195
+"GO:0031101","fin regeneration",80,8,2.07,58,0.00105,0.00105,3.86473429951691
+"GO:0007043","cell-cell junction assembly",58,13,1.5,3,2e-09,0.0014,8.66666666666667
+"GO:0042060","wound healing",115,10,2.97,54,0.00078,0.00184,3.36700336700337
+"GO:0015669","gas transport",14,9,0.36,1,8.2e-12,0.00189,25
+"GO:0007155","cell adhesion",539,33,13.92,20,3.9e-06,0.002,2.37068965517241
+"GO:0007398","ectoderm development",11,3,0.28,74,0.00241,0.00241,10.7142857142857
+"GO:0043049","otic placode formation",11,3,0.28,75,0.00241,0.00241,10.7142857142857
+"GO:0048814","regulation of dendrite morphogenesis",11,3,0.28,76,0.00241,0.00241,10.7142857142857
+"GO:0007165","signal transduction",2831,74,73.09,881,0.47336,0.00272,1.01245040361199
+"GO:0006695","cholesterol biosynthetic process",24,4,0.62,80,0.00308,0.00308,6.45161290322581
+"GO:0051016","barbed-end actin filament capping",24,4,0.62,81,0.00308,0.00308,6.45161290322581
+"GO:0007156","homophilic cell adhesion via plasma membrane adhesion molecules",76,7,1.96,85,0.00342,0.00342,3.57142857142857
+"GO:0060319","primitive erythrocyte differentiation",26,4,0.67,91,0.00417,0.00417,5.97014925373134
+"GO:0009888","tissue development",1355,61,34.98,26,1.1e-05,0.00473,1.74385363064608

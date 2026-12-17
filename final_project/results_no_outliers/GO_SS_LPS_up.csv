@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0001516","prostaglandin biosynthetic process",10,2,0.02,1,0.00023,0.00023,100
+"GO:0019369","arachidonate metabolic process",12,2,0.03,3,0.00034,0.00034,66.6666666666667
+"GO:0001666","response to hypoxia",73,2,0.17,23,0.01251,0.01251,11.7647058823529
+"GO:0006979","response to oxidative stress",78,2,0.18,28,0.01419,0.01419,11.1111111111111
+"GO:0030007","intracellular potassium ion homeostasis",10,1,0.02,35,0.02313,0.02313,50
+"GO:0070509","calcium ion import",10,1,0.02,36,0.02313,0.02313,50
+"GO:0006002","fructose 6-phosphate metabolic process",11,1,0.03,39,0.02542,0.02542,33.3333333333333
+"GO:0006883","intracellular sodium ion homeostasis",11,1,0.03,40,0.02542,0.02542,33.3333333333333
+"GO:0007212","G protein-coupled dopamine receptor signaling pathway",11,1,0.03,41,0.02542,0.02542,33.3333333333333
+"GO:0007631","feeding behavior",11,1,0.03,42,0.02542,0.02542,33.3333333333333
+"GO:0008078","mesodermal cell migration",11,1,0.03,43,0.02542,0.02542,33.3333333333333
+"GO:0098508","endothelial to hematopoietic transition",11,1,0.03,44,0.02542,0.02542,33.3333333333333
+"GO:0001964","startle response",12,1,0.03,47,0.0277,0.0277,33.3333333333333
+"GO:0022010","central nervous system myelination",12,1,0.03,48,0.0277,0.0277,33.3333333333333
+"GO:0030388","fructose 1,6-bisphosphate metabolic process",12,1,0.03,49,0.0277,0.0277,33.3333333333333
+"GO:0043153","entrainment of circadian clock by photoperiod",12,1,0.03,50,0.0277,0.0277,33.3333333333333
+"GO:0090132","epithelium migration",12,1,0.03,51,0.0277,0.0277,33.3333333333333
+"GO:0006468","protein phosphorylation",511,4,1.19,54,0.02984,0.02984,3.36134453781513
+"GO:0006970","response to osmotic stress",13,1,0.03,55,0.02997,0.02997,33.3333333333333
+"GO:0031641","regulation of myelination",13,1,0.03,56,0.02997,0.02997,33.3333333333333
+"GO:0031644","regulation of nervous system process",13,1,0.03,57,0.02997,0.02997,33.3333333333333
+"GO:0035476","angioblast cell migration",13,1,0.03,58,0.02997,0.02997,33.3333333333333
+"GO:0036376","sodium ion export across plasma membrane",13,1,0.03,59,0.02997,0.02997,33.3333333333333
+"GO:0098659","inorganic cation import across plasma membrane",37,2,0.09,13,0.00334,0.0312,22.2222222222222
+"GO:0009404","toxin metabolic process",14,1,0.03,69,0.03224,0.03224,33.3333333333333
+"GO:0051014","actin filament severing",15,1,0.04,70,0.0345,0.0345,25
+"GO:0007623","circadian rhythm",65,2,0.15,20,0.01001,0.03566,13.3333333333333
+"GO:0019320","hexose catabolic process",16,1,0.04,72,0.03676,0.03676,25
+"GO:0042541","hemoglobin biosynthetic process",18,1,0.04,77,0.04127,0.04127,25
+"GO:0071910","determination of liver left/right asymmetry",18,1,0.04,78,0.04127,0.04127,25

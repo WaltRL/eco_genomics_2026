@@ -1,0 +1,31 @@
+"GO.ID","Term","Annotated","Significant","Expected","Rank in classicFisher","classicFisher","weight01Fisher","Enrichment"
+"GO:0043605","amide catabolic process",12,4,0.18,17,2.3e-05,2.3e-05,22.2222222222222
+"GO:0170035","L-amino acid catabolic process",63,7,0.96,20,4.5e-05,0.00016,7.29166666666667
+"GO:0170040","proteinogenic amino acid catabolic process",65,7,0.99,24,5.5e-05,0.00024,7.07070707070707
+"GO:0044272","sulfur compound biosynthetic process",60,8,0.91,11,3.1e-06,4e-04,8.79120879120879
+"GO:0009437","carnitine metabolic process",11,3,0.17,37,0.00052,0.00052,17.6470588235294
+"GO:0006635","fatty acid beta-oxidation",40,6,0.61,18,2.8e-05,0.00099,9.83606557377049
+"GO:0019752","carboxylic acid metabolic process",421,35,6.41,2,5.9e-17,0.00112,5.46021840873635
+"GO:0006811","monoatomic ion transport",311,7,4.74,337,0.19613,0.00113,1.47679324894515
+"GO:0006631","fatty acid metabolic process",168,16,2.56,9,4.7e-09,0.00129,6.25
+"GO:0007005","mitochondrion organization",172,9,2.62,48,0.00123,0.00171,3.43511450381679
+"GO:0006536","glutamate metabolic process",17,3,0.26,52,0.00201,0.00201,11.5384615384615
+"GO:0006120","mitochondrial electron transport, NADH to ubiquinone",20,3,0.3,56,0.00326,0.00326,10
+"GO:0019217","regulation of fatty acid metabolic process",20,3,0.3,57,0.00326,0.00326,10
+"GO:0009074","aromatic amino acid family catabolic process",21,3,0.32,60,0.00376,0.00376,9.375
+"GO:0009069","serine family amino acid metabolic process",22,3,0.34,64,0.00431,0.00947,8.8235294117647
+"GO:0006555","methionine metabolic process",10,2,0.15,79,0.00957,0.00957,13.3333333333333
+"GO:0033539","fatty acid beta-oxidation using acyl-CoA dehydrogenase",10,2,0.15,80,0.00957,0.00957,13.3333333333333
+"GO:0042559","pteridine-containing compound biosynthetic process",10,2,0.15,81,0.00957,0.00957,13.3333333333333
+"GO:0062013","positive regulation of small molecule metabolic process",10,2,0.15,82,0.00957,0.00957,13.3333333333333
+"GO:0170036","import into the mitochondrion",10,2,0.15,83,0.00957,0.00957,13.3333333333333
+"GO:0015695","organic cation transport",30,3,0.46,87,0.0104,0.0104,6.52173913043478
+"GO:0006637","acyl-CoA metabolic process",45,5,0.69,39,0.00057,0.01121,7.2463768115942
+"GO:0035469","determination of pancreatic left/right asymmetry",11,2,0.17,90,0.01158,0.01158,11.7647058823529
+"GO:0051017","actin filament bundle assembly",32,4,0.49,49,0.00133,0.01346,8.16326530612245
+"GO:0046456","icosanoid biosynthetic process",12,2,0.18,97,0.01376,0.01376,11.1111111111111
+"GO:0050994","regulation of lipid catabolic process",12,2,0.18,98,0.01376,0.01376,11.1111111111111
+"GO:0016053","organic acid biosynthetic process",128,9,1.95,30,0.00014,0.01459,4.61538461538462
+"GO:0032543","mitochondrial translation",35,3,0.53,100,0.01587,0.01587,5.66037735849057
+"GO:0000097","sulfur amino acid biosynthetic process",13,2,0.2,101,0.0161,0.0161,10
+"GO:0046653","tetrahydrofolate metabolic process",13,2,0.2,102,0.0161,0.0161,10
