@@ -1,6 +1,6 @@
---------------------------------------------------------------------------------
+#--------------------------------------------------------------------------------
 #Final Project - Zebra Fish Transcriptomics Analysis
---------------------------------------------------------------------------------
+#--------------------------------------------------------------------------------
   
 #Canva Link for Figures: https://canva.link/u71fid4tng8kdgx
   
@@ -35,6 +35,17 @@ library(org.Dr.eg.db)
 library(WGCNA)
 library(CorLevelPlot)
 library(Rmisc)
+
+pkgs <- c("DESeq2", "topGO", "org.Dr.eg.db", "WGCNA", "vsn", "UpSetR",
+          "pheatmap", "ggplot2", "ggpubr", "gridExtra", "RColorBrewer", "dplyr")
+R.version.string
+data.frame(package = pkgs,
+           version = sapply(pkgs, function(p) as.character(packageVersion(p))),
+           row.names = NULL)
+
+citation()                # how to cite your R version
+citation("topGO")         # repeat for pheatmap and org.Dr.eg.db
+sessionInfo()             # save this with your code
 
 ###sample upload###
 ###get count data files from directory###
@@ -813,6 +824,19 @@ plotDendroAndColors(bwnet$dendrograms[[1]], cbind(bwnet$unmergedColors, bwnet$co
                     hang= 0.03,
                     guideHang = 0.05)
 
+## Module sizes (grey = unassigned genes, so it is left out)
+mod_sizes <- table(bwnet$colors)
+n_grey    <- sum(bwnet$colors == "grey")
+mod_sizes <- mod_sizes[names(mod_sizes) != "grey"]
+
+sort(mod_sizes, decreasing = TRUE)            # genes in each module
+c(n_modules = length(mod_sizes),
+  mean      = round(mean(mod_sizes), 1),
+  median    = median(mod_sizes),
+  smallest  = min(mod_sizes),
+  largest   = max(mod_sizes),
+  unassigned_grey = n_grey)
+
 # grey module = all genes that doesn't fall into other modules were assigned to the grey module
 # with higher soft power, more genes fall into the grey module
 
@@ -885,6 +909,30 @@ hm_wgcna <- pheatmap(mt$cor,
                      main = "Module-trait correlations (* p<0.05, ** p<0.01, *** p<0.001)",
                      silent = TRUE)
 grid::grid.newpage(); grid::grid.draw(hm_wgcna$gtable)
+
+mods <- sub("^ME", "", rownames(mt$cor))
+trs  <- colnames(mt$cor)
+
+wgcna_stats <- data.frame(
+  module  = rep(mods, times = length(trs)),
+  n_genes = rep(as.integer(table(bwnet$colors)[mods]), times = length(trs)),
+  trait   = rep(trs, each = length(mods)),
+  n_fish  = rep(colSums(!is.na(traits[, trs])), each = length(mods)),
+  r       = round(as.vector(mt$cor), 2),
+  p       = signif(as.vector(mt$p), 3),
+  padj    = signif(as.vector(module.trait.padj), 3))
+
+# the four modules you are reporting
+subset(wgcna_stats, module %in% c("red", "midnightblue", "purple", "lightyellow"))
+
+# everything starred on the heatmap, strongest first
+starred <- subset(wgcna_stats, p < 0.05)
+starred[order(starred$p), ]
+
+# how many hold up after correcting for multiple tests
+c(starred = sum(wgcna_stats$p < 0.05), FDR = sum(wgcna_stats$padj < 0.05))
+
+write.csv(wgcna_stats, file.path(results_dir, "WGCNA_module_trait_stats.csv"), row.names = FALSE)
 
 ## 7.5 GO enrichment of selected modules ---------------------------------------
 # Module genes vs. all genes in the network (run_topGO() and plot_GO() are from Part 5).
